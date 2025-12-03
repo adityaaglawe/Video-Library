@@ -1,3 +1,6 @@
+Video Library is an application designed to help users organize, manage, and access their video collections efficiently. It allows users to add, categorize, search, and play videos within a user-friendly interface, making video management simple and convenient.
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
